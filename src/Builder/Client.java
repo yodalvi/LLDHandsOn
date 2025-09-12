@@ -4,14 +4,14 @@ public class Client {
     public static void main(String[] args) {
         Student.Builder builder = Student.getBuilder();
         builder.setAge(12);
-        builder.setName("Jitendra");
+        builder.setName("Alok");
         builder.setGradYear(2021);
 
-//        Student jitendra = new Student(builder);
+//        Student alok = new Student(builder);
 
 //        Student student = new Student(builder);
 
-        Student jitendra = builder.build();
+        Student alok = builder.build();
 
         // Production Builder code
         Student st1 = Student.getBuilder()
